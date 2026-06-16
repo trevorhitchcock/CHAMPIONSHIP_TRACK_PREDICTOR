@@ -1,5 +1,7 @@
 # -------------------------
+
 # Raw data / generated data
+
 # -------------------------
 
 data/olympics/
@@ -12,32 +14,41 @@ data/features/
 data/predictions/
 
 # Keep data folder documentation
+
 !data/README.md
 
 # -------------------------
+
 # Kaggle credentials
+
 # -------------------------
 
 kaggle.json
 
 # -------------------------
+
 # Jupyter
+
 # -------------------------
 
 .ipynb_checkpoints/
 
 # -------------------------
+
 # Python
+
 # -------------------------
 
-__pycache__/
+**pycache**/
 *.pyc
 *.pyo
 *.pyd
 .Python
 
 # -------------------------
+
 # Virtual environments
+
 # -------------------------
 
 .env
@@ -46,14 +57,18 @@ venv/
 env/
 
 # -------------------------
+
 # IDE / editor files
+
 # -------------------------
 
 .vscode/
 .idea/
 
 # -------------------------
+
 # OS files
+
 # -------------------------
 
 .DS_Store

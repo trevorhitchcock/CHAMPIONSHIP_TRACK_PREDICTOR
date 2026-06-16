@@ -1,3 +1,126 @@
+# Championship Track Predictor
+
+This project predicts Olympic participation and medal outcomes for individual running events using athletes' pre-Olympic season performances from World Athletics data.
+
+The core question is:
+
+> Given an athlete's performances before the Olympic Games, can we predict whether they make the Olympics or win a medal?
+
+This project uses real, messy track and field data and focuses on practical data science problems such as data cleaning, athlete matching, event standardization, leakage prevention, feature engineering, class imbalance, and model evaluation.
+
+## Current Scope
+
+Current project scope:
+
+* Olympic years: 1984–2016
+* Sport: Athletics
+* Events: individual running events
+
+  * 100m
+  * 200m
+  * 400m
+  * 800m
+  * 1500m
+  * 5000m
+  * 10000m
+  * Marathon
+  * 100m hurdles
+  * 110m hurdles
+  * 400m hurdles
+  * 3000m steeplechase
+* Excludes:
+
+  * Relays
+  * Race walks
+  * Field events
+  * Combined events
+  * Pre-1984 Olympic years
+
+## Targets
+
+The current targets are:
+
+* `made_olympics`: whether an athlete appeared in the Olympic event that year
+* `medaled`: whether an athlete won gold, silver, or bronze
+
+The first baseline model focuses on predicting `made_olympics`.
+
+Future versions may add:
+
+* `made_final`
+* `round_reached`
+* `olympic_place`
+
+Those require fuller round-by-round Olympic results.
+
+## Data Sources
+
+Raw data is not included in this repository.
+
+Datasets used:
+
+1. World Athletics Database
+   Used for athlete performances before each Olympics.
+
+2. World Athletics All-Time Rankings
+   Used for additional performance/ranking context and coverage checks.
+
+3. Olympic Track & Field Results
+   Used during initial exploration.
+
+4. 120 Years of Olympic History: Athletes and Results
+   Used to create Olympic participation and medal labels.
+
+## Data Setup
+
+Install the Kaggle API:
+
+```bash
+pip install kaggle
+```
+
+Create a Kaggle API token from your Kaggle account settings.
+
+Do not commit your `kaggle.json` file. It contains private credentials and is ignored by `.gitignore`.
+
+To download the datasets, run:
+
+```bash
+python scripts/download_data.py
+```
+
+Expected raw data folder structure after downloading:
+
+```text
+data/
+  olympics/
+  olympic_history/
+  world-athletics-database/
+  world-athletics_all-time-top-lists/
+```
+
+## Project Structure
+
+```text
+championship-track-predictor/
+│
+├── data/
+│   └── README.md
+│
+├── notebooks/
+│   ├── 01_data_cleaning_and_matching.ipynb
+│   ├── 02_feature_engineering.ipynb
+│   └── 03_baseline_modeling.ipynb
+│
+├── scripts/
+│   └── download_data.py
+│
+├── README.md
+└── .gitignore
+```
+
+The `data/` folder is ignored by Git because the raw and generated datasets are too large to include in the repository. The `data/README.md` file documents the expected data folder structure.
+
 ## Notebook Overview
 
 ### 01 Data Cleaning and Matching
@@ -178,7 +301,7 @@ Planned next steps:
 * Improve athlete matching with more robust fuzzy matching
 * Add country-level historical strength features
 * Add event-depth features from yearly World Athletics rankings
-* Improve README with charts and final model comparisons
+* Add charts and model comparisons to the README
 
 ## Project Status
 
