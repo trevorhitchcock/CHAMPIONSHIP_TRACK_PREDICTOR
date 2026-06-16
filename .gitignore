@@ -1,0 +1,60 @@
+# -------------------------
+# Raw data / generated data
+# -------------------------
+
+data/olympics/
+data/olympic_history/
+data/world-athletics-database/
+data/world-athletics_all-time-top-lists/
+
+data/processed/
+data/features/
+data/predictions/
+
+# Keep data folder documentation
+!data/README.md
+
+# -------------------------
+# Kaggle credentials
+# -------------------------
+
+kaggle.json
+
+# -------------------------
+# Jupyter
+# -------------------------
+
+.ipynb_checkpoints/
+
+# -------------------------
+# Python
+# -------------------------
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# -------------------------
+# Virtual environments
+# -------------------------
+
+.env
+.venv/
+venv/
+env/
+
+# -------------------------
+# IDE / editor files
+# -------------------------
+
+.vscode/
+.idea/
+
+# -------------------------
+# OS files
+# -------------------------
+
+.DS_Store
+Thumbs.db
